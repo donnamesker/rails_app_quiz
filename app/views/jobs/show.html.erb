@@ -1,0 +1,12 @@
+<h1><%= @job.job_title %></h1>
+<p><span style="font-weight: bold">URL: </span><%= @job.url %></p>
+<p><span style="font-weight: bold">Employer Name: </span><%= @job.employer_name %></p>
+<p><span style="font-weight: bold">Employer Description: </span><%= @job.employer_description %></p>
+<p><span style="font-weight: bold">Job Title: </span><%= @job.job_title %></p>
+<p><span style="font-weight: bold">Job Description: </span><%= @job.job_description %></p>
+<p><span style="font-weight: bold">Year Experience: </span><%= @job.year_of_experience %></p>
+<p><span style="font-weight: bold">Education Requirement: </span><%= @job.education_requirement %></p>
+<p><span style="font-weight: bold">Industry: </span><%= @job.industry %></p>
+<p><span style="font-weight: bold">Base Salary: </span><%= @job.base_salary %></p>
+<p><span style="font-weight: bold">Employment Type ID: </span><%= @job.employment_type_id %></p>
+<p><%= button_to "Back", "/jobs/", :method => "get" %></p>

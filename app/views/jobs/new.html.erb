@@ -1,0 +1,49 @@
+<link rel="stylesheet" href="mainc.css">
+<h1>New job</h1>
+
+<%= form_with model: @job do |form| %>
+  <div>
+    <%= form.label :url %>
+    <%= form.text_field :url %>
+  </div>
+  <div>
+    <%= form.label :employer_name %>
+    <%= form.text_field :employer_name %>
+  </div>
+  <div>
+    <%= form.label :employer_description %>
+    <%= form.text_area :employer_description %>
+  </div>
+  <div>
+    <%= form.label :job_title %>
+    <%= form.text_field :job_title %>
+  </div>
+  <div>
+    <%= form.label :job_description %>
+    <%= form.text_area :job_description %>
+  </div>
+  <div>
+    <%= form.label :year_of_experience %>
+    <%= form.number_field :namyear_of_experiencee %>
+  </div>
+  <div>
+    <%= form.label :education_requirement %>
+    <%= form.text_field :education_requirement %>
+  </div>
+  <div>
+    <%= form.label :industry %>
+    <%= form.number_field :industry %>
+  </div>
+  <div>
+    <%= form.label :base_salary %>
+    <%= form.number_field :base_salary %>
+  </div>
+  <div>
+    <%= form.label :employment_type_id %>
+    <%= form.text_field :employment_type_id %>
+  </div>
+
+  <div style="margin-top: 20px; margin-left: 125px;">
+    <%= form.submit %>
+  </div>
+<% end %>

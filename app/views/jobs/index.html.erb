@@ -1,0 +1,22 @@
+<h1>Jobs</h1>
+
+<p><%= button_to "New Job", "/jobs/new", :method => "get" %></p>
+
+<div id="jobs">
+
+  <% @jobs.each do |job| %>
+    <div class="border-bottom">
+        <p class="mt-0 mb-0"><span class="d-inline-block fw-bold w-25">URL: </span><%= job.url %></p>
+        <p class="mt-0 mb-0"><span class="d-inline-block fw-bold w-25">Employer Name: </span><%= job.employer_name %></p>
+        <p class="mt-0 mb-0"><span class="d-inline-block fw-bold w-25">Employer Description: </span><%= job.employer_description %></p>
+        <p class="mt-0 mb-0"><span class="d-inline-block fw-bold w-25">Job Title: </span><%= job.job_title %></p>
+        <p class="mt-0 mb-0"><span class="d-inline-block fw-bold w-25">Job Description: </span><%= job.job_description %></p>
+        <p class="mt-0 mb-0"><span class="d-inline-block fw-bold w-25">Year Experience: </span><%= job.year_of_experience %></p>
+        <p class="mt-0 mb-0"><span class="d-inline-block fw-bold w-25">Education Requirement: </span><%= job.education_requirement %></p>
+        <p class="mt-0 mb-0"><span class="d-inline-block fw-bold w-25">Industry: </span><%= job.industry %></p>
+        <p class="mt-0 mb-0"><span class="d-inline-block fw-bold w-25">Base Salary: </span><%= job.base_salary %></p>
+        <p class="mt-0 mb-0"><span class="d-inline-block fw-bold w-25">Employment Type ID: </span><%= job.employment_type_id %></p>
+        <p><%= button_to "View", job, :method => "get" %></p>
+    </div>
+  <% end %>
+</div>
